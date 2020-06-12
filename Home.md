@@ -1,4 +1,4 @@
-Nome do sistema
+TruckExpress 
 ===================
 
 Índice Analítico
@@ -32,18 +32,24 @@ Incluir índice de conteúdo do documento que estiver sendo elaborado
 
 ## 1. Introdução
 
-Este Documento de Especificação de Objetivos e Requisitos (EOR) têm, como objetivo, descrever as características e funcionalidades do sistema **<nome>**, assim como sua função e objetivos; além de definir as tecnologias que ele emprega e o processo de engenharia do mesmo. 
-Sobre o sistema: O **<nome>**  como intuito principal facilitar a contratação de caminhoneiros autônomos para serviços pontuais para empresas de grande, médio ou pequeno porte; centralizando todas as informações e realizando todo o controle de contratação.	
+Este Documento de Especificação de Objetivos e Requisitos (EOR) têm, como objetivo, descrever as características e funcionalidades do sistema TruckExpress, assim como sua função e objetivos; além de definir as tecnologias que ele emprega e o processo de engenharia do mesmo. 
+Sobre o sistema: O TruckExpress tem como intuito principal facilitar a contratação de caminhoneiros autônomos para serviços pontuais para empresas de grande, médio ou pequeno porte; centralizando todas as informações e realizando todo o controle de contratação.	
 
 ### 1.1 Objetivos
 	
 Este documento tem os seguintes objetivos:	
 •	Definir o público-alvo do sistema e o problema a ser resolvido;	
-•	Definir  casos de uso e requisitos do sistema a fim de conduzir a equipe de que será fará o seu desenvolvimento;	
+
+•	Definir  casos de uso e requisitos do sistema a fim de conduzir a equipe de que será fará o seu desenvolvimento;
+	
 •	Estabelecer uma relação de negociação e concordância entre os interessados pelo sistema;	
+
 •	Reduzir o trabalho com o projeto, codificação e testes do **<nome>** através da especificação dos requisitos;	
+
 •	Estabelecer prazos e os custos de desenvolvimento;	
+
 •	Facilitar a transferência para novas equipes de desenvolvimento e manutenção, tão quanto  novos clientes e/ou usuários;
+
 •	Prover uma base para a evolução futura do sistema.	
 
 ### 1.2 Público Alvo
@@ -52,32 +58,15 @@ O público alvo deste documento serão funcionários das equipes de desenvolvime
 
 ### 1.3 Organização do documento
 
-A seção 2 descreve os problemas que levaram à criação do sistema, a missão e funcionalidades básicas deste, e quais são os maiores interessados por ele. A seção 3, por sua vez, define os principais requisitos não funcionais do **<nome>**, além de algumas de suas restrições. Já a seção 4 fala dos requisitos que são funcionais, além de relatar diversos casos de uso do sistema.
-Por fim, a seção 5 auxilia no desenvolvimento de funcionalidades futuras (continuação do sistema), enquanto as seções 6, 7, e 8 se referem, respectivamente: à aprovação formal do documento, à bibliografia e ao conteúdo adicional anexado a este artigo (exemplo: fotos da interface do sistema).
+A seção 2 descreve os problemas que levaram à criação do sistema, a missão e funcionalidades básicas deste, e quais são os maiores interessados por ele. A seção 3, por sua vez, define os principais requisitos não funcionais do TruckExpress, além de algumas de suas restrições. Já a parte 4 deste documento determina os requisitos que são funcionais, além de relatar diversos casos de uso do sistema.
+Por fim, a seção 5 auxilia no desenvolvimento de funcionalidades futuras (continuação do sistema), enquanto as divisões 6, 7, e 8 se referem, respectivamente: à aprovação formal do documento, à bibliografia e ao conteúdo adicional anexado a este artigo (exemplo: fotos da interface do sistema).
 
 
 ## 2. Descrição do problema e do sistema
 -----------------------------------------
 
-Nesta seção o sistema objeto da especificação de requisitos deve ser descrito. O domínio do problema que deverá ser resolvido pelo sistema deve ser explicado e também as características específicas do problema no contexto da empresa em que o sistema deverá ser utilizado. As subseções seguintes podem ser colocadas no documento EOR para separar cada conteúdo específico, mas também pode ser usado um estilo de texto sem separação de subseções desde que todo o conteúdo seja coberto.
-
-_### 2.1 Identificação e missão do Sistema_
-
-_Identificar o sistema objeto da especificação de requisitos e definir em poucas palavras qual é a missão do sistema que está sendo considerado neste documento._
-
-_### 2.2 Domínio do problema e contexto de sua aplicação_
-
-_A descrição do domínio do problema deve complementar e detalhar a visão geral do domínio do problema identificando o contexto deste problema no ambiente alvo (ambiente do cliente alvo)._
-_Exemplo:_
-_Suponha que o domínio do problema seja a venda de produtos em um comércio varejista. Esta seção deverá explicar em que consiste o problema de vender produtos em uma empresa que atua no comércio varejista, ou seja, descrever genericamente quais são os processos de negócio envolvidos e seus objetivos. Além disso, o problema deve ser contextualizado mostrando as características específicas do problema na empresa alvo._
-
-_### 2.3 Descrição dos interessados do sistema_
-
-_Descrever os perfis de cada interessado envolvido com o sistema._
-
-_| Interessado(s) 	| Descrição 	|_
-_|:----------------:	|---------	|_
-_| Nome do perfil do interessado. Por exemplo: (cliente, atendente, vendedor, gerente comercial, etc.) | Descrever o perfil do interessado e como se espera que seja sua interação com o sistema direta ou indiretamente. Por exemplo, o vendedor da loja é a pessoa que atende os clientes e registra as vendas que são feitas. |_
+O problema que levou à criação deste sistema foi a dificuldade que empresas (sejam de pequeno, médio ou grande porte) enfrentam na contratação e gerência de contratos de caminhoneiros. Exemplos destes problemas são a dificuldade em armazenar e organizar os dados dos contratados, que chegam a somar inúmeros registros, tornando-se onerosa a alteração dos mesmos. A missão do TruckExpress é auxiliá-las neste quesito,  permitindo que as  contratações e a gerência destas possam ser feitas de maneira fácil e amigável, em uma interface que promova a organização e separa as informações por data de cadastro e alteração. 
+Além disso, este sistema permite relatoriar os dados nele contidos,  facilmente permitindo que estes sejam exibidas  e distribuídas por membros das empresas. Todos os acessos se dão por trás de uma camada de segurança promovida pelo sistema de login. os maiores interessados no TruckExpress  são empresas **FALTANDO**
 
 _## 3. Requisitos e restrições não funcionais _
 _--------------------------------------------_
