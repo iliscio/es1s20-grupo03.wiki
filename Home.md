@@ -118,9 +118,9 @@ _Elaborar uma lista de todos os requisitos não funcionais. Considerar requisito
 
 09) O site não deve apresentar demora para carregar as páginas e informações, ou para realizar o download de um contrato.
 
-_### 3.7 Requisitos e restrições de disponibilidade (RDIS)._
+### 3.7 Requisitos e restrições de disponibilidade (RDIS)
 
-_Especificar os requisitos de disponibilidade necessários para o software de uma forma global:_
+_Especificar os requisitos de disponibilidade necessários para o software de uma forma global:
 10) Período de disponibilidade: 24 horas por dia
 
 11) Período máximo para recuperação do software em caso de falha: 1 dia (24 horas)
@@ -135,19 +135,12 @@ _Especificar os requisitos de disponibilidade necessários para o software de um
 
 15) Devem haver informações de controle sobre as últimas alterações feitas no registro
 
-_### 3.9 Requisitos e Restrições de Manutenibilidade (RMAN)_
+### 3.9 Requisitos e Restrições de Manutenibilidade (RMAN)
 
-_Especificar os requisitos que visam facilitar a manutenção posterior do software, tais como:_
-_1. Requisitos de reutilização (exemplo: uso de implementação orientada a objetos; bibliotecas de classes e padrões de projeto);_
-_2. Requisitos de modularização (exemplo: valores para métricas de acoplamento entre módulos; máximo de pontos de função por módulo);_
-_3. Requisitos de configuração (exemplo: regras para controle de versões);_
-_4. Requisitos de documentação (exemplo: documentação de programa)_
-_Exemplo:_
+Especificar os requisitos que visam facilitar a manutenção posterior do software, tais como:
+16) Deve-se tentar, sempre que possível os princípios da programação orientada a objetos.
 
-_| Ref.  	|                          Descrição                       	| Caso de Uso |_
-_|-------	|----------------------------------------------------------	|---------------|_
-_| RMANx	| Descrição do requisito RMANx | CSUy, CSUm ... |_
-
+17) O controle de versões e a descrição de problemas no sistema devem ser feitos pelo GitHub.
 
 _## 4. Casos de Uso e Requisitos Funcionais_
 _---------------------------------_
@@ -262,11 +255,11 @@ _| RFUN 11.1 | Quando as configurações do metrônomo são definidas, o usuári
 ## 5. Requisitos Futuros (RFUT)
 ---------------------------------
 
-07) Mais opções para geração de relatório (permitir customização).
+18) Mais opções para geração de relatório (permitir customização).
 
-08) Uma tela que demonstre a situação financeira dos contratos (exemplo: custo mensal somado).
+19) Uma tela que demonstre a situação financeira dos contratos (exemplo: custo mensal somado).
 
-09) Uma tela que permita, de forma amigável, cadastrar novos usuários (atualmente isso deve ser feito pelo banco).
+20) Uma tela que permita, de forma amigável, cadastrar novos usuários (atualmente isso deve ser feito pelo banco).
 
 
 ## 6. Aprovação Formal 
