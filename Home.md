@@ -21,7 +21,6 @@ Incluir índice de conteúdo do documento que estiver sendo elaborado
     * 3.8 [Requisitos e Restrições de Manutenibilidade (RMAN)](#39-requisitos-e-restrições-de-manutenibilidade-rman)	
 * 4. [Casos de Uso e Requisitos Funcionais](#4-casos-de-uso-e-requisitos-funcionais)	
     * 4.1 [Diagramas de Caso de Uso e Lista de casos de uso](#41-diagramas-de-caso-de-uso-e-lista-de-casos-de-uso)	
-    * 4.2 [Descrição de Casos de Uso](#42-descrição-de-casos-de-uso)	
 * 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)		
 * 6. [Aprovação Formal](#6-aprovação-formal)	
 * 7. [Bibliografia](#7-bibliografia)	
