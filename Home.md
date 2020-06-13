@@ -10,9 +10,6 @@ Incluir índice de conteúdo do documento que estiver sendo elaborado
     * 1.2 [Público Alvo](#12-público-alvo)	
     * 1.3 [Organização do documento](#13-organização-do-documento)	
 * 2. [Descrição do problema e do sistema](#2-descrição-do-problema-e-do-sistema)
-    * 2.1 [Identificação e missão do Sistema](#21-identificação-e-missão-do-sistema)	
-    * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)	
-    * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)	
 * 3. [Requisitos e restrições não funcionais](#3-requisitos-e-restrições-não-funcionais)
     * 3.1 [Requisitos e Restrições de Usabilidade (RUS)](#31-requisitos-e-restrições-de-usabilidade-rus)	
     * 3.2 [Requisitos e Restrições de Interface Homem-Computador (RHIC)](#32-requisitos-e-restrições-de-interface-homem-computador-rhic)	
@@ -66,7 +63,7 @@ Por fim, a seção 5 auxilia no desenvolvimento de funcionalidades futuras (cont
 -----------------------------------------
 
 O problema que levou à criação deste sistema foi a dificuldade que empresas (sejam de pequeno, médio ou grande porte) enfrentam na contratação e gerência de contratos de caminhoneiros. Exemplos destes problemas são a dificuldade em armazenar e organizar os dados dos contratados, que chegam a somar inúmeros registros, tornando-se onerosa a alteração dos mesmos. A missão do TruckExpress é auxiliá-las neste quesito,  permitindo que as  contratações e a gerência destas possam ser feitas de maneira fácil e amigável, em uma interface que promova a organização e separa as informações por data de cadastro e alteração. 
-Além disso, este sistema permite relatoriar os dados nele contidos,  facilmente permitindo que estes sejam exibidas  e distribuídas por membros das empresas. Todos os acessos se dão por trás de uma camada de segurança promovida pelo sistema de login. os maiores interessados no TruckExpress  são empresas **FALTANDO**
+Além disso, este sistema permite relatoriar os dados nele contidos,  facilmente permitindo que estes sejam exibidas  e distribuídas por membros das empresas. Todos os acessos se dão por trás de uma camada de segurança promovida pelo sistema de login. Os maiores interessados no TruckExpress  são empresas que não possuem transportem próprio ou que possuem porém não são capazes de receber a demanda.
 
 _## 3. Requisitos e restrições não funcionais _
 _--------------------------------------------_
@@ -284,16 +281,16 @@ _|-------|------------|---------------|_
 _|  | |   |_
 
 
-_## 6. Aprovação Formal _
-_---------------------------------------------_
+## 6. Aprovação Formal 
+---------------------------------------------
 
-_Por meio deste documento, confirmo que os requisitos aqui presentes abordam todas as áreas do sistema a ser desenvolvido e de requisitos futuros (sejam elas melhorias ou novas funcionalidades), de forma a desenvolver um software com qualidade e segurança. Confirmo também que este documento aborda todos os requisitos e funcionalidades de forma correta e clara ao que foi solicitado e ao que foi dito e pedido nas entrevistas, etnografias e questionários. Confirmo também que não há requisitos extras neste documento, todos os requisitos aqui citados foram requeridos e atendem à alguma funcionalidade necessária._
+"Por meio deste documento, confirmo que os requisitos aqui presentes abordam todas as áreas do sistema a ser desenvolvido e de requisitos futuros (sejam elas melhorias ou novas funcionalidades), de forma a desenvolver um software com qualidade e segurança. Confirmo também que este documento aborda todos os requisitos e funcionalidades de forma correta e clara [...]. Confirmo também que não há requisitos extras neste documento, todos os requisitos aqui citados foram requeridos e atendem à alguma funcionalidade necessária."
 
-_## 7. Bibliografia_
-_---------------------------------------------_
+## 7. Bibliografia
+---------------------------------------------
 
-_[1] Ronaldo Lopes de Oliveira, EOR – Modelo de Documento de Especificação de Objetivos e Requisitos de Software, Versão 2.0, abril de 2014._
-_Meta-Modelo usado como guia para definição do formato e conteúdo deste documento._
+[1] github.com/DroidFoundry/DroidMetronome/wiki/TEMPLATE-Documento-de-Especificação-de-Objetivos-e-Requisitos-(EOR) -
+Link do qual foi pego o modelo de referência para o documento, além do texto de aprovação formal.
 
 _## 8. Anexos _
 _---------------------------------------------_
