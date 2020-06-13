@@ -70,82 +70,70 @@ _--------------------------------------------_
 
 _Elaborar uma lista de todos os requisitos não funcionais. Considerar requisitos de informação, de interface, de projeto, de arquitetura de software, de plataforma de hardware, de plataforma de software, de plataforma de comunicação, de desempenho, de disponibilidade, de segurança, de manutenibilidade, de portabilidade e de documentação. A lista poderá ser dividida por tipo de requisito, mas é importante que os requisitos tenham uma identificação única para que possam ser referenciados sem ambigüidades no futuro._
 
-_### 3.1 Requisitos e Restrições de Usabilidade (RUS)_
+### 3.1 Requisitos e Restrições de Usabilidade (RUS)
 
-_Elaborar uma lista de todas as necessidades de informação que o software não pode deixar de atender. Esta lista deverá ser classificada em informações cadastrais e informações gerenciais. Por exemplo, para um software de vendas existem, entre outras, as seguintes necessidades de informação:_
-_Exemplo:_
+01) Deve haver uma tela de cadastro com as seguintes informações: 
+* Nome 
+* tipo de conta 
+* tipo de registro 
+* número de documento 
+* código do país 
+* número de telefone com DDD
+* e-mail 
+* CEP 
+* País, estado, cidade, rua, bairro, complemento e número 
+* Caminhões possuídos 
 
-_| Ref. 	|              Descrição                                               	| Caso de Uso     	|_
-_|------	|-------------------------------------------------------------------	|-----------------	|_
-_| RINFx | Descrição do requisito RINFx  | CSUy, CSUm ...  |_
-
-_Estes requisitos de informação são importantes para verificar a qualidade da modelagem de dados que for feita.       _
-
-_### 3.2	Requisitos e Restrições de Interface Homem-Computador (RHIC)_
-
-_Definir os aspectos de Interface Homem Computador (IHC) como: conteúdo de informações, fatores ergonômicos, dispositivos de interação, formato de apresentação, tipo de diálogo, e mecanismos de ajuda alocados a cada perfil/grupo/tarefa de usuário. Descrever, em particular, os requisitos de usabilidade para cada perfil/grupo/tarefa de usuário. Por exemplo, pode-se definir como requisito que as opções de menu do sistema tenham teclas de atalho associadas. _
-_Exemplo:_
-
-_| Ref.  	|                          Descrição                       	| Caso de Uso |_
-_|-------	|----------------------------------------------------------	|---------------|_
-_| RIHCx 	| Descrição do requisito RIHCx | CSUy, CSUm ... |_
+02) Os contratos devem ser identificados pelas seguintes informações:
+* ID
+* Nome do contratante
+* Nome do contratado
+* Documento do contratado
+* Status
+* Data de entrega
+* Data do contrato
 
 
-_### 3.4 Requisitos e Restrições de Plataforma de Hardware (RPHW)_
+03) 
 
-_Identificar e descrever requisitos e restrições relacionadas com a plataforma de hardware que será utilizada pelo software:_
-_Exemplo:_
 
-_| Ref.  	|                          Descrição                       	| Caso de Uso |_
-_|-------	|----------------------------------------------------------	|---------------|_
-_| RPHWx	| Descrição do requisito RPHWx | CSUy, CSUm ... |_
+### 3.2	Requisitos e Restrições de Interface Homem-Computador (RHIC)
 
-_### 3.5 Requisitos e Restrições de Plataforma de Software (RPSW)_
+04) A tela deve ter uma aparência moderna e limpa
 
-_Se o software tiver que ser executado em plataformas de software específicas, essas plataformas de software deverão ser definidas:_
-_1. Sistema Operacional: identificar e descrever o sistema operacional em que o software deverá ser executado;_
-_2. Softwares Básicos: identificar SGBD, linguagem de programação, ferramentas CASE e outros._
-_Se houver mais de uma plataforma de software, deve-se especificar qual a plataforma principal e em que situações as outras plataformas podem ser utilizadas._
-_Exemplo:_
+05) Os botões devem facilmente ser identificados
 
-_| Ref.  	|                          Descrição                       	| Caso de Uso |_
-_|-------	|----------------------------------------------------------	|---------------|_
-_| RPSWx | Descrição do requisito RSPWx | CSUy, CSUm ... |_
+06) Deve haver um menu lateral para a localização do usuário do sistema
 
-_### 3.6 Requisitos e Restrições de Desempenho (RDES)_
 
-_Identificar e descrever os requisitos e restrições de desempenho do software._
-_Exemplo:_
+### 3.4 Requisitos e Restrições de Plataforma de Hardware (RPHW)
 
-_| Ref.  	|                          Descrição                       	| Caso de Uso |_
-_|-------	|----------------------------------------------------------	|---------------|_
-_| RDESx | Descrição do requisito RDESx | CSUy, CSUm ... |_
+07) O site deve funcionar bem mesmo em computadores de baixo custa ou em conexões de internet pouco robustas.
+
+### 3.5 Requisitos e Restrições de Plataforma de Software (RPSW)
+
+08) O site deve ser corretamente exibido em todos os navegadores comuns (Internet Explorer, Mozilla Firefox, Google Chrome, Edge, Opera, Safari).
+
+### 3.6 Requisitos e Restrições de Desempenho (RDES)
+
+09) O site não deve apresentar demora para carregar as páginas e informações, ou para realizar o download de um contrato.
 
 _### 3.7 Requisitos e restrições de disponibilidade (RDIS)._
 
 _Especificar os requisitos de disponibilidade necessários para o software de uma forma global:_
-_1. Período de disponibilidade: horário comercial, 24 horas por dia, etc._
-_2. Período máximo para recuperação do software em caso de falha._
-_Devem ser definidos os tipos de falha e a tolerância aceitável para cada tipo de falha. Os tipos de falha podem ser definidos em função dos requisitos funcionais e de dados, mas não se restringem a estes. Por exemplo: a função “Registrar Venda” deve ter um tempo para recuperação de falha de no máximo uma hora (o que significa que esta função não poderá ficar mais do que uma hora indisponível para o usuário em nenhuma circunstância). _
-_Exemplo:_
+10) Período de disponibilidade: 24 horas por dia
 
-_| Ref.  	|                          Descrição                       	| Caso de Uso |_
-_|-------	|----------------------------------------------------------	|---------------|_
-_| RDISx	| Descrição do requisito RDISx | CSUy, CSUm ... |_
+11) Período máximo para recuperação do software em caso de falha: 1 dia (24 horas)
 
-_### 3.8 Requisitos e Restrições de Segurança (RSEG)_
+12) Falhas toleráveis: Downloads não muito eficientes, desde que o tempo seja viável para as empresas.
 
-_Especificar os requisitos de segurança necessários para controle de acesso ao software. Definir a necessidade, por exemplo, de:_
-_1. Verificação de senha;_
-_2. Criptografia de dados;_
-_3. Registro das operações efetuadas;_
-_4. Habilitação de funções por perfil de usuário;_
-_5. Acesso seletivo aos dados e funções._
-_Exemplo:_
+### 3.8 Requisitos e Restrições de Segurança (RSEG)
 
-_| Ref.  	|              Descrição                      	| Caso de Uso 	|_
-_|-------	|------------------------------------------	|-------------	|_
-_| RSEGx | Descrição do requisito RSEGx | CSUy, CSUm ... |_
+13) Deve haver uma tela de login para dar acesso às informações
+
+14) Criptografia básica de senhas
+
+15) Devem haver informações de controle sobre as últimas alterações feitas no registro
 
 _### 3.9 Requisitos e Restrições de Manutenibilidade (RMAN)_
 
@@ -271,14 +259,14 @@ _| Ref.     |                          Descrição                       	| Cate
 _|-------|----------------------------------------------------------|---------------|---------------|_
 _| RFUN 11.1 | Quando as configurações do metrônomo são definidas, o usuário inicia as batidas. | Evidente | Alta|_
 
-_## 5. Requisitos Futuros (RFUT)_
-_---------------------------------_
+## 5. Requisitos Futuros (RFUT)
+---------------------------------
 
-_Este espaço é reservado para o surgimento de futuros requisitos._
+07) Mais opções para geração de relatório (permitir customização).
 
-_| Ref.|   Descrição | Caso de Uso |_
-_|-------|------------|---------------|_
-_|  | |   |_
+08) Uma tela que demonstre a situação financeira dos contratos (exemplo: custo mensal somado).
+
+09) Uma tela que permita, de forma amigável, cadastrar novos usuários (atualmente isso deve ser feito pelo banco).
 
 
 ## 6. Aprovação Formal 
@@ -292,5 +280,11 @@ _|  | |   |_
 [1] github.com/DroidFoundry/DroidMetronome/wiki/TEMPLATE-Documento-de-Especificação-de-Objetivos-e-Requisitos-(EOR) -
 Link do qual foi pego o modelo de referência para o documento, além do texto de aprovação formal.
 
-_## 8. Anexos _
-_---------------------------------------------_
+## 8. Anexos 
+---------------------------------------------
+![Tela de Login](https://i.imgur.com/W6BCYCF.jpg)
+![Tela de Cadastro](https://i.imgur.com/wZ25cov.jpg)
+![Tela de Histórico](https://i.imgur.com/sFCCQ1W.jpg)
+![Tela de Próximas Pendências](https://i.imgur.com/DjsZUx4.jpg)
+![Carregando um contrato](https://i.imgur.com/ttfbVCM.jpg)
+![Exemplo de contrato gerado pelo sistema](https://i.imgur.com/uA3hD7e.jpg)
