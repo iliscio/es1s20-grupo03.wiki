@@ -137,7 +137,6 @@ _Especificar os requisitos de disponibilidade necessários para o software de um
 
 ### 3.9 Requisitos e Restrições de Manutenibilidade (RMAN)
 
-Especificar os requisitos que visam facilitar a manutenção posterior do software, tais como:
 16) Deve-se tentar, sempre que possível os princípios da programação orientada a objetos.
 
 17) O controle de versões e a descrição de problemas no sistema devem ser feitos pelo GitHub.
@@ -149,108 +148,6 @@ _### 4.1 Diagramas de Caso de Uso e Lista de casos de uso_
 
 _![](http://postimg.org/image/skrz04i6x/)_
 
-_### 4.2 Descrição de Casos de Uso_
-
-_**CSU1**- Definir compasso_
-	_Ator(es): Usuário_
-	_Descrição: Neste caso de uso, o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 1.1 | Possibilitar ao usuário definir os padrões de pulsos e repousos. | Evidente |Alta  |_
-
-_**CSU2**- Definir velocidade do compasso do metrônomo_
-	_Ator(es): Usuário_
-	_Descrição: Este caso de uso ocorre quando o usuário precisa modificar a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto)._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 2.1 | Possibilitar ao usuário modificar a velocidade com que as batidas ocorrem antes de iniciar as batidas. | Evidente |Alta  |_
-_| RFUN 2.2 | O usuário pausa os batimentos para regular o intervalo das batidas | Oculta |Média  |_
-
-_**CSU3**- Definir som do compasso_
-	_Ator(es): Usuário_
-	_Descrição: O usuário tem a possibilidade de selecionar alguns sons pré-definidos. Estes sons estarão já no “.apk”, de forma que o usuário possa selecionar o que mais lhe agradar. _
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 3.1 | Possibilitar ao usuário selecionar uma melodia de batida para tocar em um loop na velocidade selecionada. | Evidente |Alta  |_
-
-_**CSU4**- Colocar timer de funcionamento do metrônomo_
-	_Ator(es): Usuário_
-	_Descrição: O usuário tem a possibilidade de definir um tempo de duração das batidas._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 4.1 | Possibilitar que o usuário defina o tempo de duração das batidas, sendo este medido em minutos. | Evidente | Média |_
-_| RFUN 4.2 | O usuário pode optar por pausar os batimentos antes do tempo pré-determinado. | Evidente | Média |_
-
-_**CSU5**- Escolher figura rítmica_
-	_Ator(es): Usuário_
-	_Descrição: A figura rítmica é uma parte fundamental para o funcionamento de um metrônomo, sendo este o responsável por definir a duração do compasso._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 5.1 | O usuário tem a opção de selecionar uma figura  rítmica para definir o compasso. | Evidente | Alta|_
-
-_**CSU6**- Visualizar informações sobre o aplicativo_
-	_Ator(es): Usuário_
-	_Descrição: Dentro das configurações será disponibilizado para o usuário algumas informações a respeito do sistema “DroidMetronome”. _
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 6.1 | O usuário tem a possibilidade de consultar as informações a respeito do sistema “DroidMetronome”. | Evidente | Média |_
-
-_**CSU7**- Definir modo vibratório_
-	_Ator(es): Usuário_
-	_Descrição: O sistema contará com a possibilidade de além dos sons das batidas, o aparelho poderá vibrar de forma a acompanhar os batimentos._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 7.1 | Possibilitar que o usuário ative o modo vibratório, onde o aparelho vibrará a cada batimento. | Evidente | Baixa |_
-
-_**CSU8**- Definir modo LED_
-	_Ator(es): Usuário_
-	_Descrição: Descrição: O sistema contará com a possibilidade de além dos sons das batidas e das vibrações do aparelho, o aparelho poderá acender e desligar a luz LED do aparelho de forma a acompanhar os batimentos._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 8.1 | Possibilitar que o usuário ative o modo LED, onde o aparelho acenderá e deligará a luz LED do aparelho a cada batimento. | Evidente | Baixa |_
-
-_**CSU9**- Definir modo Auto-Lock_
-	_Ator(es): Usuário_
-	_Descrição: Durante a reprodução do aplicativo, o usuário tem a opção de bloquear o aplicativo para que a tela não seja bloqueada._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 9.1 | O usuário tem a possibilidade de ativar e desativar o modo Auto-Lock, no qual impede que o sistema entre em modo de descanso. | Evidente | Média|_
-
-_**CSU10**- Integrar com redes sociais_
-	_Ator(es): Usuário_
-	_Descrição: O usuário tem a possibilidade de divulgar que está usando o sistema “DroidMetronome” para as redes sociais como Twitter, Facebook, Whattsapp entre outros._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 10.1 | O usuário pode compartilhar nas redes sociais que está utilizando o sistema “DroidMetronome”. | Evidente | Média|_
-
-_**CSU11**- Reproduzir compasso_
-	_Ator(es): Usuário_
-	_Descrição: Neste caso de uso, inicia-se as batidas do metrônomo com as configurações selecionadas pelo usuário._
-	_Requisitos Funcionais:_
-
-_| Ref.     |                          Descrição                       	| Categoria | Prioridade |_
-_|-------|----------------------------------------------------------|---------------|---------------|_
-_| RFUN 11.1 | Quando as configurações do metrônomo são definidas, o usuário inicia as batidas. | Evidente | Alta|_
 
 ## 5. Requisitos Futuros (RFUT)
 ---------------------------------
