@@ -21,6 +21,7 @@ Incluir índice de conteúdo do documento que estiver sendo elaborado
     * 3.8 [Requisitos e Restrições de Manutenibilidade (RMAN)](#39-requisitos-e-restrições-de-manutenibilidade-rman)	
 * 4. [Casos de Uso e Requisitos Funcionais](#4-casos-de-uso-e-requisitos-funcionais)	
     * 4.1 [Diagramas de Caso de Uso e Lista de casos de uso](#41-diagramas-de-caso-de-uso-e-lista-de-casos-de-uso)	
+    * 4.2 [Descrição dos Casos de Uso](#42-descrição-dos-casos-de-uso)	
 * 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)		
 * 6. [Aprovação Formal](#6-aprovação-formal)	
 * 7. [Bibliografia](#7-bibliografia)	
@@ -140,12 +141,59 @@ _Especificar os requisitos de disponibilidade necessários para o software de um
 
 17) O controle de versões e a descrição de problemas no sistema devem ser feitos pelo GitHub.
 
-_## 4. Casos de Uso e Requisitos Funcionais_
-_---------------------------------_
+## 4. Casos de Uso e Requisitos Funcionais
+---------------------------------
 
-_### 4.1 Diagramas de Caso de Uso e Lista de casos de uso_
+### 4.1 Diagramas de Caso de Uso e Lista de casos de uso
 
-_![](http://postimg.org/image/skrz04i6x/)_
+![](https://i.imgur.com/d6uJukk.jpg)
+
+### 4.2 Descrição dos casos de uso
+
+01) Autenticar usuário
+  Este caso de uso é responsável por autenticar o usuário no sistema
+  Pré-condição: Nenhuma
+  Pós condição: Se uma combinação de usuário e senha válida for inserida, o usuário é logado e o sistema é liberado com as informações acessíveis a ele
+  Fluxo de eventos principal: 
+    1) O contratante insere o login e senha
+    2) O sistema checa se a combinação de login e senha é válida
+    3) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
+02) Registrar dados ou carregar contrato
+  Este caso de uso é responsável alimentar o sistema com dados de perfil ou de contrato
+  Pré-condição: Estar logado
+  Pós condição: As informações são devidamente ordenadas na interface do sistema
+  Fluxo de eventos principal: 
+    1) O contratante carrega um contrato ou cadastra um perfil de caminhoneiro
+    2) O sistema checa se todos os campos foram validamente inseridos
+    3) O sistema registra as informações
+
+01) Autenticar usuário
+  Este caso de uso é responsável por autenticar o usuário no sistema
+  Pré-condição: Nenhuma
+  Pós condição: Se uma combinação de usuário e senha válida for inserida, o usuário é logado e o sistema é liberado com as informações acessíveis a ele
+  Fluxo de eventos principal: 
+    1) O contratante insere o login e senha
+    2) O sistema checa se a combinação de login e senha é válida
+    3) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
+
+01) Autenticar usuário
+  Este caso de uso é responsável por autenticar o usuário no sistema
+  Pré-condição: Nenhuma
+  Pós condição: Se uma combinação de usuário e senha válida for inserida, o usuário é logado e o sistema é liberado com as informações acessíveis a ele
+  Fluxo de eventos principal: 
+    1) O contratante insere o login e senha
+    2) O sistema checa se a combinação de login e senha é válida
+    3) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
+
+01) Autenticar usuário
+  Este caso de uso é responsável por autenticar o usuário no sistema
+  Pré-condição: Nenhuma
+  Pós condição: Se uma combinação de usuário e senha válida for inserida, o usuário é logado e o sistema é liberado com as informações acessíveis a ele
+  Fluxo de eventos principal: 
+    1) O contratante insere o login e senha
+    2) O sistema checa se a combinação de login e senha é válida
+    3) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
+
 
 
 ## 5. Requisitos Futuros (RFUT)
