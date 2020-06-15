@@ -146,7 +146,7 @@ _Especificar os requisitos de disponibilidade necessários para o software de um
 
 ### 4.1 Diagramas de Caso de Uso e Lista de casos de uso
 
-![](https://i.imgur.com/d6uJukk.jpg)
+![](https://i.imgur.com/j0K6Z6X.jpg)
 
 ### 4.2 Descrição dos casos de uso
 
@@ -155,45 +155,35 @@ _Especificar os requisitos de disponibilidade necessários para o software de um
   Pré-condição: Nenhuma
   Pós condição: Se uma combinação de usuário e senha válida for inserida, o usuário é logado e o sistema é liberado com as informações acessíveis a ele
   Fluxo de eventos principal: 
-    1) O contratante insere o login e senha
-    2) O sistema checa se a combinação de login e senha é válida
-    3) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
+    I) O contratante insere o login e senha
+    II) O sistema checa se a combinação de login e senha é válida
+    III) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
+
 02) Registrar dados ou carregar contrato
   Este caso de uso é responsável alimentar o sistema com dados de perfil ou de contrato
   Pré-condição: Estar logado
   Pós condição: As informações são devidamente ordenadas na interface do sistema
   Fluxo de eventos principal: 
-    1) O contratante carrega um contrato ou cadastra um perfil de caminhoneiro
-    2) O sistema checa se todos os campos foram validamente inseridos
-    3) O sistema registra as informações
+    I) O contratante carrega um contrato ou cadastra um perfil de caminhoneiro
+    II) O sistema checa se todos os campos foram validamente inseridos
+    III) O sistema registra as informações
 
-01) Autenticar usuário
-  Este caso de uso é responsável por autenticar o usuário no sistema
-  Pré-condição: Nenhuma
-  Pós condição: Se uma combinação de usuário e senha válida for inserida, o usuário é logado e o sistema é liberado com as informações acessíveis a ele
+03) Visualizar contratos pendentes
+  Este caso de uso é responsável por exibir as informações pedidas pelo contratante com os parâmetros definidos (exemplo: período de datas ou status de pendência)
+  Pré-condição: Estar logado no sistema
+  Pós condição: Nenhuma
   Fluxo de eventos principal: 
-    1) O contratante insere o login e senha
-    2) O sistema checa se a combinação de login e senha é válida
-    3) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
+    I) O abre qualquer uma das páginas que exibem informações sobre os contratos
+    II) O sistema exibe as informações, aplicando parâmetros de ordenação caso necessário
 
-01) Autenticar usuário
-  Este caso de uso é responsável por autenticar o usuário no sistema
-  Pré-condição: Nenhuma
-  Pós condição: Se uma combinação de usuário e senha válida for inserida, o usuário é logado e o sistema é liberado com as informações acessíveis a ele
+04) Gerar contrato impresso
+  Este caso de uso é responsável por gerar um documento de extensão ".docx" com as informações do contrato selecionado
+  Pré-condição: Estar logado no sistema e ter selecionado um contrato
+  Pós condição: Nenhuma
   Fluxo de eventos principal: 
-    1) O contratante insere o login e senha
-    2) O sistema checa se a combinação de login e senha é válida
-    3) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
-
-01) Autenticar usuário
-  Este caso de uso é responsável por autenticar o usuário no sistema
-  Pré-condição: Nenhuma
-  Pós condição: Se uma combinação de usuário e senha válida for inserida, o usuário é logado e o sistema é liberado com as informações acessíveis a ele
-  Fluxo de eventos principal: 
-    1) O contratante insere o login e senha
-    2) O sistema checa se a combinação de login e senha é válida
-    3) O sistema registra o início da sessão e exibe e/ou "permite a inserção" de informações acessíveis ao usuário
-
+    I) O contratante clica em "baixar contrato"
+    II) O sistema gera um documento com as informações do contrato
+    III) O navegador baixa esse documento
 
 
 ## 5. Requisitos Futuros (RFUT)
