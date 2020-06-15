@@ -20,7 +20,7 @@ Incluir índice de conteúdo do documento que estiver sendo elaborado
     * 3.7 [Requisitos e Restrições de Segurança (RSEG)](#38-requisitos-e-restrições-de-segurança-rseg)	
     * 3.8 [Requisitos e Restrições de Manutenibilidade (RMAN)](#39-requisitos-e-restrições-de-manutenibilidade-rman)	
 * 4. [Casos de Uso e Requisitos Funcionais](#4-casos-de-uso-e-requisitos-funcionais)	
-    * 4.1 [Diagramas de Caso de Uso e Lista de casos de uso](#41-diagramas-de-caso-de-uso-e-lista-de-casos-de-uso)	
+    * 4.1 [Diagramas de Caso de Uso ](#41-diagramas-de-caso-de-uso)	
     * 4.2 [Descrição dos Casos de Uso](#42-descrição-dos-casos-de-uso)	
 * 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)		
 * 6. [Aprovação Formal](#6-aprovação-formal)	
@@ -144,7 +144,7 @@ _Especificar os requisitos de disponibilidade necessários para o software de um
 ## 4. Casos de Uso e Requisitos Funcionais
 ---------------------------------
 
-### 4.1 Diagramas de Caso de Uso e Lista de casos de uso
+### 4.1 Diagramas de Caso de Uso
 
 ![](https://i.imgur.com/j0K6Z6X.jpg)
 
